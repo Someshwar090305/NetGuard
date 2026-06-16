@@ -1,0 +1,2 @@
+# Place sample .pcap files here for offline testing.
+# Example: python capture/sniffer.py -r data/samples/traffic.pcap
